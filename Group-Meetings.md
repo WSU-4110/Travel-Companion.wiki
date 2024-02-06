@@ -48,3 +48,15 @@
 * Apply FR and NFR list to github "issues" page
 * Assignment 2 submission
 
+## In-Person Meeting 2/6/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Made sure all members had branches made cloned from dev branch
+* Installed current required software to run website framework
+* Discussed Assignments and Labwork Requiremments
