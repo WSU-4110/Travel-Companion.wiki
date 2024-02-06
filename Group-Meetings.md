@@ -5,7 +5,7 @@ Members Attended:
 * Tracy Hall-Petry
 * Michael Rago
 * Sharefa Alshaary
-* Brandon Sokolowski <\n>
+* Brandon Sokolowski </n>
 Topics:
 * Brainstormed and created presentation 1 slides
 * Assigned presentation topics to each team member
