@@ -1,49 +1,49 @@
 # Group Meetings
 ## Online Meeting 1/20/2024
-Members Attended:
+**Members Attended:**
 * Christopher Cooley
 * Tracy Hall-Petry
 * Michael Rago
 * Sharefa Alshaary
-* Brandon Sokolowski <br>
-Topics:
+* Brandon Sokolowski <br><br>
+**Topics:**
 * Brainstormed and created presentation 1 slides
 * Assigned presentation topics to each team member
 
 ## Online Meeting 1/23/2024
-Members Attended:
+**Members Attended:**
 * Christopher Cooley
 * Tracy Hall-Petry
 * Michael Rago
 * Sharefa Alshaary
 * Brandon Sokolowski
-* Nabaha Abdul
-Topics:
+* Nabaha Abdul <br><br>
+**Topics:**
 * Rehearse Presentation
 * Final presentation modifications
 * Presentation submission 
 
 ## Online Meeting 1/25/2024
-Members Attended:
+**Members Attended:**
 * Christopher Cooley
 * Tracy Hall-Petry
 * Michael Rago
 * Sharefa Alshaary
-* Nabaha Abdul
-Topics:
+* Nabaha Abdul<br><br>
+**Topics:**
 * Composed FR and NFR for Assignment 2
 * Distributed FR and NFR to team members
 * Discussed potential order of FR and NFR to be developed (Brief, not exhaustive)
 
 ## Online Meeting 1/30/2024
-Members Attended:
+**Members Attended:**
 * Christopher Cooley
 * Tracy Hall-Petry
 * Michael Rago
 * Sharefa Alshaary
 * Brandon Sokolowski
-* Nabaha Abdul
-Topics:
+* Nabaha Abdul <br><br>
+**Topics:**
 * Completed FR and NFR documentation
 * Apply FR and NFR list to github "issues" page
 * Assignment 2 submission
