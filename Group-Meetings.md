@@ -84,3 +84,4 @@
 * Code Review for pull request by Michael
 * Created Use Case Diagram as a group for Lab Assignment 3
 * Chose individual use cases to do for Lab Assignment 3
+* Discussed remaining development goals for sprint 1
