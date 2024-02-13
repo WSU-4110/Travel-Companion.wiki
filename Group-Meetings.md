@@ -71,3 +71,16 @@
 * Discussed Sprint Backlog 
 * Planned dedicating time to familiarization with software
 * Selected FR's and NFR's to be worked on
+
+## In-Person Meeting 2/13/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Code Review for pull request by Michael
+* Created Use Case Diagram as a group for Lab Assignment 3
+* Chose individual use cases to do for Lab Assignment 3
