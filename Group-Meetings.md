@@ -60,3 +60,14 @@
 * Made sure all members had branches made cloned from dev branch
 * Installed current required software to run website framework
 * Discussed Assignments and Labwork Requiremments
+
+## Online Meeting 2/10/2024
+**Members Attended:**
+* Christopher Cooley
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski<br><br>
+**Topics:**
+* Discussed Sprint Backlog 
+* Planned dedicating time to familiarization with software
+* Selected FR's and NFR's to be worked on
