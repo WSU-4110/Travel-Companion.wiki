@@ -13,3 +13,9 @@
 - Set up database to hold user trips
 - Create JS interface with trip storage service
 - Create basic page to provide examples of how this is used
+
+## FR16 Navigation Sidebar
+- Create sidebar to navigate site
+- Style sidebar according to current page styling
+- Functional links with relative icons
+- Make collapsible and apply proper transitions 
