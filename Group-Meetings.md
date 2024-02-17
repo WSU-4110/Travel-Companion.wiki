@@ -85,3 +85,15 @@
 * Created Use Case Diagram as a group for Lab Assignment 3
 * Chose individual use cases to do for Lab Assignment 3
 * Discussed remaining development goals for sprint 1
+
+## Online Meeting 2/17/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski<br><br>
+**Topics:**
+* Discussed plans for presentation at end of sprint
+* Covered what everyone completed this sprint and what needs to be done before presentation
+* Spoke about doing code review and merging all development branches to development and then merging development to main before presentation
