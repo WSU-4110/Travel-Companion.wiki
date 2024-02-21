@@ -97,3 +97,18 @@
 * Discussed plans for presentation at end of sprint
 * Covered what everyone completed this sprint and what needs to be done before presentation
 * Spoke about doing code review and merging all development branches to development and then merging development to main before presentation
+
+## In-Person Meeting 2/20/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Finalized UML diagram for submission
+* Merged everyone's changes into developmnet branch
+* Got everyone's beanch up to date with development
+* Merged development into main
+* Reviewed for sprint 1 presentation 
