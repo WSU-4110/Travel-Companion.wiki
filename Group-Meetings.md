@@ -112,3 +112,42 @@
 * Got everyone's beanch up to date with development
 * Merged development into main
 * Reviewed for sprint 1 presentation 
+
+## In-Person Meeting 2/27/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Discussed Upcoming Assignment
+* Standard Scrum Topics ( What you did, what you're going to do, etc..)
+* Checked status of everyones independent development
+
+## Online Meeting 3/2/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul<br><br>
+**Topics:**
+* Scrum topics
+* Derived plan to create trip object and saving data to object
+* Set a goal of determining endpoints in pages to save to trip objects
+
+## In-Person Meeting 3/5/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Sprint 2 work and planning
+* Created Goals for Presentation 3
+* Typical Scrum meeting questioning
