@@ -151,3 +151,81 @@
 * Sprint 2 work and planning
 * Created Goals for Presentation 3
 * Typical Scrum meeting questioning
+
+## Online Meeting 3/9/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul<br><br>
+**Topics:**
+* Scrum topics (What everyone has completed and what they plan to work on)
+* Presentation 3 planning.
+
+## In-Person Meeting 3/12/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Sprint 2 work and planning
+* Assessed Goals for Presentation 3 and progress towards goals
+* Typical Scrum meeting questioning
+
+## Online Meeting 3/16/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul<br><br>
+**Topics:**
+* Scrum topics (What everyone has completed and what they plan to work on)
+* Presentation 3 progress updates
+
+## In-Person Meeting 3/19/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Sprint 2 work 
+* Assessed Goals for Presentation 3 and progress towards goals 
+* Typical Scrum meeting questioning
+* Mock Presentations
+
+## Online Meeting 3/23/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul<br><br>
+**Topics:**
+* Scrum topics (What everyone has completed and what they plan to work on)
+* Presentation 3 progress updates 
+* Final Presentation 3 mock presentations
+
+## In-Person Meeting 3/26/2024
+**Members Attended:**
+* Christopher Cooley
+* Tracy Hall-Petry
+* Michael Rago
+* Sharefa Alshaary
+* Brandon Sokolowski
+* Nabaha Abdul <br><br>
+**Topics:**
+* Sprint 2 work finalization
+* Final sprint 2 branch merges
+* Merged all changes to main
+* Discussed presentation
