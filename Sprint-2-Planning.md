@@ -19,7 +19,7 @@
 - Create a toolbar that displays the current trip
 - Allows the user to switch the trip they are working on
 
-## FR? AI Itinerary
+## FR7 AI Itinerary
 - Create AI Chatbot Itinerary generation
 - Test Endpoint and prompt
 
