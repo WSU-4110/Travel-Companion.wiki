@@ -15,8 +15,14 @@ instead of one person being entirely responsible for it.
 
 ## Sprint 2 Retro
 #### What went well
--
+- Getting all API calls finally working
+- Updating the page UI to look nicer and be easier to use
+- Set up a testing framework and added initial tests
+- Worked more collaboratively than last sprint
 #### What could be improved
--
+- We should work on getting the main branch up to date with development changes before the last day of the sprint
+- Some of the code quality could be improved
 #### How will next sprint be better/what did we learn?
--
+- We will make sure everyone's changes are in development before the last day of the sprint to ensure
+that we can easily merge it with main
+- Work on cleaning up some of the code logic. Probably will add a task to the sprint to do this
