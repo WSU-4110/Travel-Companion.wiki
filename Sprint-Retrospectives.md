@@ -26,3 +26,11 @@ instead of one person being entirely responsible for it.
 - We will make sure everyone's changes are in development before the last day of the sprint to ensure
 that we can easily merge it with main
 - Work on cleaning up some of the code logic. Probably will add a task to the sprint to do this
+
+## Sprint 3 Retro
+#### What went well
+- 
+#### What could be improved
+- 
+#### How will next sprint be better/what did we learn?
+- 
