@@ -1,8 +1,9 @@
 ## Sprint 1 Retro
 #### What went well
-- We got the project up and running
+- We got the project set up to be developed
 - Each team member contributed something that could be seen
 - The website has a coherent look for the most part
+- We had a working website for the end of the sprint
 #### What could be improved
 - Team members can describe their issues more
 - We could work more as a team instead of individually
