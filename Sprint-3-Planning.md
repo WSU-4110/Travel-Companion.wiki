@@ -1,7 +1,8 @@
 # Sprint 3 Backlog
 
-## FR15. Accessability
+## FR15. Accessibility
 - Add some features such as a delete confirmation component that will ask users if they are sure that they want to delete something
+- Add spinners to loading buttons for API calls
 
 ## FR8. Save Trip Functiionality
 - Flesh out the trip saving feature and allow users to save more trip data to the database
