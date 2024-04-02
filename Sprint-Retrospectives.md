@@ -7,7 +7,7 @@
 #### What could be improved
 - Team members can describe their issues more
 - We could work more as a team instead of individually
-#### How will next sprint be better?
+#### How will next sprint be better/what did we learn?
 - If a team member is sturggling on something, they should make it known to the rest
 of the team so that someone can help them progress
 - We will collaborate more when working on pages. Multiple people can have the chance to work on a specific component
@@ -18,5 +18,5 @@ instead of one person being entirely responsible for it.
 -
 #### What could be improved
 -
-#### How will next sprint be better?
+#### How will next sprint be better/what did we learn?
 -
