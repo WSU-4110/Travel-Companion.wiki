@@ -29,8 +29,11 @@ that we can easily merge it with main
 
 ## Sprint 3 Retro
 #### What went well
-- 
+- Added some finishing touches to the website
+- Got everyone's features working together
 #### What could be improved
-- 
+- Communication across members could have been a bit better
+- We could have probably got all of the features done by the end of the sprint
 #### How will next sprint be better/what did we learn?
-- 
+- Work more diligently
+- Set more attainable goals in the future
